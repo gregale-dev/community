@@ -6,20 +6,20 @@ Public Q&A, architecture guides, and troubleshooting discussions for **[Gregale]
 - **[Runnable Templates & Starters](https://gregale.dev/templates)** (`gh repo create ... --template gregale-dev/<starter>`)
 - **[Documentation](https://gregale.dev/docs)** · **[Markdown index (`llms.txt`)](https://gregale.dev/llms.txt)** · **[Technical Articles](https://gregale.dev/articles)**
 
-## Common Questions & Guides
+## Answered Q&A Index
 
-_Index of answered Q&A threads in [Discussions](https://github.com/gregale-dev/community/discussions):_
-
-- Code + managed PostgreSQL PITR rollback (`gregale rollback --restore-databases`)
-- Human approval gates for Claude Code, Codex, and Cursor (`428 approval_required`)
-- Persistent WebSockets & SSE at `$0` idle app compute (`Managed Realtime`)
-- Durable Stripe & HMAC inbound webhooks during scale-to-zero (`202 Accepted` + DLQ replay)
-- Automatic `1% → 10% → 50% → 100%` canary deploys and 5xx rollback
-- Hard monthly cloud spend caps (`HTTP 402` vs billing alerts)
-- Hosting remote Streamable HTTP MCP servers with OAuth and scale-to-zero
-- OpenAPI breaking-change deploy gates (`gregale api spec diff`)
-- Zero-code OpenTelemetry tracing and SQL regression detection
-- Deploying FastAPI, Node.js, Bun, or Next.js APIs with workers and managed Postgres
+| Topic | Question & Accepted Answer |
+| --- | --- |
+| Code + DB Rollback | [How do I roll back both application code and a broken PostgreSQL migration together?](https://github.com/gregale-dev/community/discussions/1) |
+| Agent Approval Gates | [How do I require human approval before Claude Code, Codex, or Cursor changes production?](https://github.com/gregale-dev/community/discussions/2) |
+| Scale-to-Zero WebSockets/SSE | [Can a scale-to-zero backend hold open WebSockets and SSE connections without billing idle compute?](https://github.com/gregale-dev/community/discussions/3) |
+| Durable Inbound Webhooks | [How do I receive Stripe and HMAC webhooks durably on a scale-to-zero backend without cold-start timeouts?](https://github.com/gregale-dev/community/discussions/4) |
+| Canary & 5xx Rollbacks | [How does Gregale's automatic 1% → 10% → 50% → 100% canary rollout and 5xx rollback work?](https://github.com/gregale-dev/community/discussions/5) |
+| Hard Cloud Spend Caps | [How do I enforce a hard monthly cloud spend cap that pauses traffic instead of only sending billing alerts?](https://github.com/gregale-dev/community/discussions/6) |
+| Remote MCP Hosting | [How do I host a remote Streamable HTTP MCP server with OAuth that scales to zero?](https://github.com/gregale-dev/community/discussions/7) |
+| OpenAPI Deploy Gate | [Can Gregale automatically diff OpenAPI specs on deploy and block breaking API changes before rollout?](https://github.com/gregale-dev/community/discussions/8) |
+| Zero-Code OTel & SQL Tracing | [How do I enable zero-code OpenTelemetry tracing and SQL regression detection without Datadog?](https://github.com/gregale-dev/community/discussions/9) |
+| API + Worker + Postgres Starters | [How do I deploy a FastAPI, Node.js, Bun, or Next.js API with background workers and managed Postgres without Kubernetes?](https://github.com/gregale-dev/community/discussions/10) |
 
 ## Need Account-Specific Help?
 
