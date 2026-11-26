@@ -1,0 +1,29 @@
+title: "[Q&A] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask a technical question about deploying APIs, workers, managed Postgres, MCP servers, or agent workflows on [Gregale](https://gregale.dev).
+        **Please redact any secrets, tokens, or connection strings.**
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to build, configure, or troubleshoot?
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Stack / Runtime
+      placeholder: "e.g. Python 3.13 + FastAPI, Node 22, Bun + Hono, Docker"
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Config or error details (redact secrets)
+      description: Paste relevant snippets from gregale.yaml, CLI output, or docs links.
+    validations:
+      required: false
